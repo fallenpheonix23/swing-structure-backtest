@@ -1,0 +1,6 @@
+# Output files — regenerated on each run, not tracked
+*.png
+*_trades.csv
+__pycache__/
+*.pyc
+.DS_Store
